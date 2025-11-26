@@ -1,5 +1,4 @@
 const http = require('http');
-
 const BASE_URL = 'http://localhost:3000/api';
 
 function makeRequest(method, path, body = null, token = null) {
